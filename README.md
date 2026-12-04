@@ -8,9 +8,18 @@
 <h2>Here's a quick showcase of what this dots look like</h2>
   <img src="preview.png" alt ="preview">
 
-<h3><u><b>Dependencies</b></u></h3>
+<h3>>Dependencies</h3>
+<p>Make sure you have those installed for the configuration to actually work</p>
+
+<h4>Window Manager</h4>
+<p>Hyprland(preferred) if you want to use anything else you will have to translate it yourself | hyprpaper\n</p>
+
+<h4>Applications:</h4>
+<p>nemo,kitty,nwg-look,quickshell\n</p>
+
+<h4>Utilities:</h4>
+<p>grim,slurp,swappy,hyprshot,wl-clipboard,mako,dconf,jq,socat\n</p>
 
 
-
-<h3><u>>Here's an installation guide:</u></h3>
+<h3>>Here's an installation guide:</h3>
   <p>&nbsp&nbsp&nbspSimply copy hypr and quickshell into your .config folder</p>
