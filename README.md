@@ -8,7 +8,7 @@
 <h2>Here's a quick showcase of what this dots look like</h2>
   <img src="preview.png" alt ="preview">
 
-<h3 style="color red"><u><b>Dependencies</b></u></h3>
+<h3><u><b>Dependencies</b></u></h3>
 
 
 
