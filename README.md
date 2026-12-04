@@ -25,5 +25,5 @@
   <p>&nbsp&nbsp&nbspSimply copy hypr and quickshell into your .config folder.</p>
 
 <footer>
-  <h1>The wallpapers and almost all the code is from <a href="https://github.com/diinki/linux-retroism">diinki</a></h1>
+  <h1>The wallpapers and almost all the code is from <a href="https://github.com/diinki/linux-retroism">Diinki</a></h1>
 </footer>
