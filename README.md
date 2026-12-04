@@ -8,3 +8,5 @@
 <h2>Here's a quick showcase of what this dots look like</h2>
   <img src="preview.png" alt ="preview">
 
+<h3><u>>Here's an installation guide:</u></h3>
+  <p>Simply unarchive the hypr.zip and quickshell.zip and put it in your default shell and hyprland locations</p>
