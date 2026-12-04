@@ -15,7 +15,7 @@
 <p>Hyprland(preferred) if you want to use anything else you will have to translate it yourself | hyprpaper</p>
 
 <h4>Applications:</h4>
-<p style="border-left: 4px solid #c8bfa1ff; padding: 12px 100px 1px 12px; background-color: #0000003e; margin-bottom: 8px">nemo,kitty,nwg-look,quickshell</p>
+<p>nemo,kitty,nwg-look,quickshell</p>
 
 <h4>Utilities:</h4>
 <p>grim,slurp,swappy,hyprshot,wl-clipboard,mako,dconf,jq,socat</p>
