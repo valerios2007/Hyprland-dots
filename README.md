@@ -11,14 +11,14 @@
 <h3>>Dependencies</h3>
 <p>Make sure you have those installed for the configuration to actually work</p>
 
-<h4>Window Manager</h4>
+<h4>Window Manager:</h4>
 <p>Hyprland(preferred) if you want to use anything else you will have to translate it yourself | hyprpaper</p>
 
 <h4>Applications:</h4>
 <p>nemo,kitty,nwg-look,quickshell</p>
 
 <h4>Utilities:</h4>
-<p>grim,slurp,swappy,hyprshot,wl-clipboard,mako,dconf,jq,socat</p>
+<p>grim slurp swappy hyprshot wl-clipboard mako dconf jq socat</p>
 
 
 <h3>>Here's an installation guide:</h3>
