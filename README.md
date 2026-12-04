@@ -9,4 +9,4 @@
   <img src="preview.png" alt ="preview">
 
 <h3><u>>Here's an installation guide:</u></h3>
-  <p>Simply unarchive the hypr.zip and quickshell.zip and put it in your default shell and hyprland locations</p>
+  <p>&nbspSimply unarchive the hypr.zip and quickshell.zip and put it in your default shell and hyprland locations</p>
