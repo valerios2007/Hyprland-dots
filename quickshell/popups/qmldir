@@ -1,0 +1,9 @@
+module Popups
+StartMenu 1.0 StartMenu.qml
+ThemeMenu 1.0 ThemeMenu.qml
+WallpaperMenu 1.0 WallpaperMenu.qml
+AppLauncher 1.0 AppLauncher.qml
+Lockscreen 1.0 Lockscreen.qml
+ContextMenu 1.0 ContextMenu.qml
+TrayMenu 1.0 TrayMenu.qml
+PopupWindowFrame 1.0 PopupWindowFrame.qml
