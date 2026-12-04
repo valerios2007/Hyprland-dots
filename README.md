@@ -18,7 +18,7 @@
 <p>nemo,kitty,nwg-look,quickshell</p>
 
 <h4>Utilities:</h4>
-<p>grim,slurp,swappy,hyprshot,wl-clipboard,mako,dconf,jq,socat</p>
+<p>'grim',slurp,swappy,hyprshot,wl-clipboard,mako,dconf,jq,socat</p>
 
 
 <h3>>Here's an installation guide:</h3>
